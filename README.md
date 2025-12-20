@@ -99,7 +99,7 @@ df.to_csv("user_mock_final.csv", index=False)
 
 `users_mock.json` — dados brutos (Extract)
 
-`user_mock_transfo`rmed.json — dados enriquecidos (Transform)
+`user_mock_transformed.json` — dados enriquecidos (Transform)
 
 `user_mock_final.json` — saída final em JSON (Load)
 
